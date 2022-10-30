@@ -8,3 +8,7 @@
 * [videos demo escenario 2](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_vegaa1_uniandes_edu_co/EguQQG4tQVtCj7H7DZ8wErMBFQNfQPGH1kcXLtkrzTwPsw?e=adkmea)
 
 * [Arquitectura](arquitectura)
+
+# Entrega 1
+
+* [Video Entrega 2](Video-Entrega-2)
