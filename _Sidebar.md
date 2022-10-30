@@ -9,6 +9,6 @@
 
 * [Arquitectura](arquitectura)
 
-# Entrega 1
+# Entrega 2
 
 * [Video Entrega 2](Video-Entrega-2)
