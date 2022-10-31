@@ -4,8 +4,7 @@ A continuación  se muestra el modelo de despliegue en un escenario desplegado e
 
  
   
-![image](https://user-images.githubusercontent.com/98784975/198913685-ac9ec2e4-f0ff-4cd1-85e7-b2af0d301297.png)
-
+![image](https://user-images.githubusercontent.com/98784975/198919910-70d444e3-0b3f-4ccf-820b-a8e9a98f858b.png)
 
 ## Modelo de despliegue 
 
