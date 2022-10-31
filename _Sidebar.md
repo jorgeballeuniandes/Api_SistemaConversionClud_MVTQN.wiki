@@ -12,3 +12,4 @@
 # Entrega 2
 
 * [Video Entrega 2](Video-Entrega-2)
+* [Arquitectura en CGP](arquitectura_cgp)
