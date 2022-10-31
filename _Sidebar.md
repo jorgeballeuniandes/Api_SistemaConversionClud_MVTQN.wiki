@@ -17,4 +17,4 @@
 
 * [Plan de pruebas en CGP](https://drive.google.com/file/d/1sbxYY3O1HaWD5Zzsrf2mugTBQSjyE0uy/view?usp=share_link)
 
-* [Resultados](https://drive.google.com/drive/folders/12czQAgx-U1HrVC6R3jjunyWMuG3DiXCn?usp=share_link)
+* [Resultados](https://drive.google.com/file/d/1sbxYY3O1HaWD5Zzsrf2mugTBQSjyE0uy/view?usp=share_link)
