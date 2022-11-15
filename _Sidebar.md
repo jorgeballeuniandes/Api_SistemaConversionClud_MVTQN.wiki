@@ -23,4 +23,4 @@
 
 * [Video Entrega 3](Video-Entrega-3)
 
-* [Plan de Pruebas y Resultados Entrega 3](Plan de Pruebas y Resultados Entrega 3)
+* [Plan de Pruebas y Resultados Entrega 3](Plan-de-Pruebas-y-Resultados-Entrega-3)
