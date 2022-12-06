@@ -30,3 +30,9 @@
 * [Video Entrega 4](Video-Entrega-4)
 
 * [Plan Pruebas y Resultados Entrega 4](Plan-Pruebas-y-Resultados-Entrega-4)
+
+# Entrega 5
+
+* [Video Entrega 5](Video-Entrega-5)
+
+* [Plan Pruebas y Resultados Entrega 5](Plan-Pruebas-y-Resultados-Entrega-5)
